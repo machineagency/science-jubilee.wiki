@@ -7,4 +7,4 @@ This page collates resources for building your Jubilee.
 ## Lab Automation Resources
 - [**Build Videos**](https://www.youtube.com/watch?v=8JUbr9aU8eQ). We made this series of videos to help supplement the pdf instructions found on the Jubilee wiki. These videos are catered to lab automation, as we omit the heated bed which would be necessary for e.g. 3D printing with your Jubilee. Follow along with these videos to go from sourcing parts to your first machine use!
 - [**Open Source Lab Automation Discord**](https://discord.com/invite/j9Bqv3djvN). For a more focused discussion, you can also join our Open Source Lab Automation Discord!
-- [**Lab Automation Tools**](https://github.com/machineagency/duckbot/wiki/Making-a-Science-Jubilee). Head over to the Making a Duckbot page of this wiki to check out the Duckbot-specific tools that you might want to add to your new Jubilee!
+- [**Lab Automation Tools**](https://github.com/machineagency/duckbot/wiki/Making-a-Science-Jubilee). Head over to the Making a Science Jubilee page of this wiki to check out the tools that you might want to add to your new Jubilee!
