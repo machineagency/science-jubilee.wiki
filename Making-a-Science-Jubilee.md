@@ -10,8 +10,6 @@ To make any tool you will need:
 
 ![Back of tools](docs/images/back_of_tools.png)
 
-![Duckweed Growth](docs/images/lm-loop.gif)
-
 The attachment side has 3 tool balls and a wedge plate. All tools have heat set inserts so the wedge plate can attached securely. All tools also have tool wings which allow them to sit on a parking post when they are not being used.
 (picture of parking post)
 
