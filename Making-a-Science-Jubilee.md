@@ -102,7 +102,7 @@ The 10cc syringe tool has its own page in the [Jubile3D wiki](https://jubilee3d.
 
 ## 50cc syringe tool
 **Uses**
-* High volume liquid handling
+* High volume, low precision liquid handling
 
 **Build Resources**
 * [Shopping list](https://docs.google.com/spreadsheets/d/19zSPgaUJId5xt-jpjvXQGE22AiIK3zP_XUoAT0gs4UI/edit#gid=1582949094)
