@@ -1,7 +1,7 @@
 _In progress_
 _Fix links from 'duckbot' to 'science_jubilee' after folder structure is finalized_
 
-# Making a tool
+## Fabricating a tool
 
 To make any tool you will need:
 * 3D printer
@@ -40,12 +40,14 @@ Many tools have wires that control tool components like motors and cameras. To k
 Since tools are all different sizes, it is useful for the positions of tools to have unique offsets of their x,y,z coordinates. For example, if we are using a the 50cc and 10cc syringe, the needle will will be in different places at the same x,y coordinates. We can create offsets that translate between tools so that both needles are in the same place at any x,y coordinate. 
 Jupiter notebook tutorial coming soon!
 
-## Bedplate
-We use has a unique bed plate that allows well plates to be placed securely in a consistent position. 
-The bed plate uses a combination of 3D printed, laser cut, and ordered parts. The jubilee wiki has a [Lab Automation Plate page](https://jubilee3d.com/index.php?title=Lab_Automation_Plate) with all the resources to build and set up the bed plate.
+## Decks
+We have two unique decks that allow well plates to be placed securely in a consistent position. It is important to note the Jubilee3D wiki uses the term bedplate, which is the standard in 3D printing. Jubilees for science use the term deck to make a clear distinction of plates as well plates only.
+
+**3-Layer deck** uses a combination of 3D printed, laser cut, and ordered parts. The jubilee wiki has a [Lab Automation Plate page](https://jubilee3d.com/index.php?title=Lab_Automation_Plate) with all the resources to build and set up the bed plate. Initially this bedplate was developed for sonication and is quite sturdy. However, it takes more ordered parts, more tools and more time to make. 
+
+**1-Layer deck** uses very few tools and better handles variation in lab equipment sizes.
 
 
-# Tools
 
 ## Inoculation loop tool
 Inoculation loops can be can be used with the jubilee pen tool.
@@ -70,7 +72,6 @@ Inoculation loops can be can be used with the jubilee pen tool.
 * Shopping list coming soon!
 * [Fabrication files](https://github.com/machineagency/duckbot/tree/main/Fabrication%20Files/side%20camera)
 * Assembly instructions coming soon!
-
 
 ## Top-facing camera tool
 **Uses**
