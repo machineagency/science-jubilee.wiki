@@ -33,7 +33,7 @@ All tools need a place to stay when they are not being used. Jubilee uses a park
 * [Assembly instructions](https://github.com/machineagency/jubilee/blob/main/tools/jubilee_tools/tool_posts/configurable_tool_post/assembly_instructions/parking_post_assembly_instructions.pdf)
 
 ## Wire Management
-![cable with zip ties attached](https://github.com/machineagency/science_jubilee/blob/main/docs/images/cable_management.png)
+![cable with zip ties attached](https://github.com/machineagency/science_jubilee/blob/main/docs/images/cable_management.png) <br>
 Many tools have wires that control tool components like motors and cameras. To keep wires wires out of the way we can use [large zip ties](https://www.amazon.com/Gardner-Bender-45-536UVBSP-Heavy-Duty-Electrical/dp/B000BOKN0C) to attach the wire to which hold the wires out of the way.
 
 
