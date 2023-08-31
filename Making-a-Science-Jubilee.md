@@ -8,7 +8,7 @@ To make any tool you will need:
 * Soldering iron (cheap one is fine!)
 * Hex keys
 
-![Back of tools](docs/images/back_of_tools.png)
+![Back of tools](https://github.com/machineagency/science_jubilee/blob/main/docs/images/back_of_tools.png)
 
 The attachment side has 3 tool balls and a wedge plate. All tools have heat set inserts so the wedge plate can attached securely. All tools also have tool wings which allow them to sit on a parking post when they are not being used.
 (picture of parking post)
@@ -43,9 +43,10 @@ Jupiter notebook tutorial coming soon!
 ## Decks
 We have two unique decks that allow well plates to be placed securely in a consistent position. It is important to note the Jubilee3D wiki uses the term bedplate, which is the standard in 3D printing. Jubilees for science use the term deck to make a clear distinction of plates as well plates only.
 
+![3 layer deck](https://github.com/machineagency/science_jubilee/blob/main/docs/images/3-layer_deck.jpg)
 **3-Layer deck** uses a combination of 3D printed, laser cut, and ordered parts. The jubilee wiki has a [Lab Automation Plate page](https://jubilee3d.com/index.php?title=Lab_Automation_Plate) with all the resources to build and set up the bed plate. Initially this bedplate was developed for sonication and is quite sturdy. However, it takes more ordered parts, more tools and more time to make. 
 
-![1 layer deck](https://github.com/machineagency/science_jubilee/docs/images/1-layer_deck.jpg)
+![1 layer deck](https://github.com/machineagency/science_jubilee/blob/main/docs/images/1-layer_deck.jpg)
 **1-Layer deck** uses very few tools and better handles variation in lab equipment sizes.
 
 
