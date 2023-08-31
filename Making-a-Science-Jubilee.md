@@ -33,8 +33,9 @@ All tools need a place to stay when they are not being used. Jubilee uses a park
 * [Assembly instructions](https://github.com/machineagency/jubilee/blob/main/tools/jubilee_tools/tool_posts/configurable_tool_post/assembly_instructions/parking_post_assembly_instructions.pdf)
 
 ## Wire Management
+![cable with zip ties attached](https://github.com/machineagency/science_jubilee/blob/main/docs/images/cable_management.png)
 Many tools have wires that control tool components like motors and cameras. To keep wires wires out of the way we can use [large zip ties](https://www.amazon.com/Gardner-Bender-45-536UVBSP-Heavy-Duty-Electrical/dp/B000BOKN0C) to attach the wire to which hold the wires out of the way.
-(Add pictures of zip tie setup)
+
 
 ## Setting tool offsets
 Since tools are all different sizes, it is useful for the positions of tools to have unique offsets of their x,y,z coordinates. For example, if we are using a the 50cc and 10cc syringe, the needle will will be in different places at the same x,y coordinates. We can create offsets that translate between tools so that both needles are in the same place at any x,y coordinate. 
@@ -43,10 +44,10 @@ Jupiter notebook tutorial coming soon!
 ## Decks
 We have two unique decks that allow well plates to be placed securely in a consistent position. It is important to note the Jubilee3D wiki uses the term bedplate, which is the standard in 3D printing. Jubilees for science use the term deck to make a clear distinction of plates as well plates only.
 
-![3 layer deck](https://github.com/machineagency/science_jubilee/blob/main/docs/images/3-layer_deck.jpg)
+![3 layer deck](https://github.com/machineagency/science_jubilee/blob/main/docs/images/3-layer_deck.png)
 **3-Layer deck** uses a combination of 3D printed, laser cut, and ordered parts. The jubilee wiki has a [Lab Automation Plate page](https://jubilee3d.com/index.php?title=Lab_Automation_Plate) with all the resources to build and set up the bed plate. Initially this bedplate was developed for sonication and is quite sturdy. However, it takes more ordered parts, more tools and more time to make. 
 
-![1 layer deck](https://github.com/machineagency/science_jubilee/blob/main/docs/images/1-layer_deck.jpg)
+![1 layer deck](https://github.com/machineagency/science_jubilee/blob/main/docs/images/1-layer_deck.png)
 **1-Layer deck** uses very few tools and better handles variation in lab equipment sizes.
 
 
