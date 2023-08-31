@@ -45,6 +45,7 @@ We have two unique decks that allow well plates to be placed securely in a consi
 
 **3-Layer deck** uses a combination of 3D printed, laser cut, and ordered parts. The jubilee wiki has a [Lab Automation Plate page](https://jubilee3d.com/index.php?title=Lab_Automation_Plate) with all the resources to build and set up the bed plate. Initially this bedplate was developed for sonication and is quite sturdy. However, it takes more ordered parts, more tools and more time to make. 
 
+![1 layer deck](https://github.com/machineagency/science_jubilee/docs/images/1-layer_deck.jpg)
 **1-Layer deck** uses very few tools and better handles variation in lab equipment sizes.
 
 
