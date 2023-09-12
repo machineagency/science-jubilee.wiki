@@ -1,3 +1,5 @@
+Last edited by: Blair, 2023.09.12
+
 Welcome to the Science Jubilee wiki!
 
 ## What is a Science Jubilee?
