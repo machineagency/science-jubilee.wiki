@@ -50,7 +50,15 @@ We have two unique decks that allow well plates to be placed securely in a consi
 ![1 layer deck](https://github.com/machineagency/science_jubilee/blob/main/docs/images/1-layer_deck.png)
 **1-Layer deck** uses very few tools and better handles variation in lab equipment sizes.
 
+## OpenTrons Pipette Tool
+Allows an OpenTrons pipette (OT2) to be used on Jubilee
 
+**Uses**
+* Precision Liquid handling
+* Liquid mixing in small wells
+
+**Build Resources**
+_coming soon!_
 
 ## Inoculation loop tool
 Inoculation loops can be can be used with the jubilee pen tool.
