@@ -58,7 +58,7 @@ Allows an OpenTrons pipette (OT2) to be used on Jubilee
 * Liquid mixing in small wells
 
 **Build Resources**
-_coming soon!_
+* [Shopping list](https://docs.google.com/spreadsheets/d/1Bp4ZdpHsX01EHIsc5mqbzi92CpQlax4KNS-QtPmUZUM/edit#gid=1582949094)
 
 ## Inoculation loop tool
 Inoculation loops can be can be used with the jubilee pen tool.
@@ -92,7 +92,7 @@ Inoculation loops can be can be used with the jubilee pen tool.
 * [Camera](https://www.amazon.com/gp/product/B013JTY8WY)
 * [Connector](https://www.amazon.com/gp/product/B06XDNBM63)
 * [Lens set (optional)](https://www.amazon.com/gp/product/B07L92S9MT)
-* Shopping list coming soon!
+* [Shopping list](https://docs.google.com/spreadsheets/d/1tAfpRQ-bWUp4ZjfNWZ-xMEz7VdB0njFj5mrWlFsbCec/edit#gid=1582949094)
 * [Fabrication files](https://github.com/machineagency/duckbot/tree/main/Fabrication%20Files/top%20camera)
 * Assembly instructions coming soon!
 
@@ -117,7 +117,7 @@ The 10cc syringe tool has its own page in the [Jubile3D wiki](https://jubilee3d.
 * High volume, low precision liquid handling
 
 **Build Resources**
-* [Shopping list](https://docs.google.com/spreadsheets/d/19zSPgaUJId5xt-jpjvXQGE22AiIK3zP_XUoAT0gs4UI/edit#gid=1582949094)
+* [Shopping list](https://docs.google.com/spreadsheets/d/1dzYCANGRitjmSln1L18kpxdwvJ4aC7_5i7mdd5O8iDQ/edit#gid=1582949094)
 * [Fabrication files](https://github.com/machineagency/duckbot/tree/main/Fabrication%20Files/50cc%20syringe)
 * [Assembly Instructions](https://github.com/machineagency/jubilee_syringe_tool/blob/main/assembly_instructions/syringe_assembly_instructions.pdf)
 * (Assembly video coming soon!)
